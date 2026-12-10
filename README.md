@@ -8,7 +8,7 @@
 
 An editorial-style portfolio telling the story of my path into software engineering.
 
-**[View the live site →](https://sbongakonkemkhabela.github.io/portfolio/)**
+**[View the live site →](https://sbongakonkemkhabelapersonalbioo.vercel.app/)**
 
 ![HTML5](https://img.shields.io/badge/HTML5-242522?style=flat&logo=html5&logoColor=F5F1E8)
 ![CSS3](https://img.shields.io/badge/CSS3-242522?style=flat&logo=css3&logoColor=F5F1E8)
